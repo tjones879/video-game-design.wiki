@@ -29,6 +29,18 @@ calculations.
 of all calculations. Higher values will improve accuracy at the cost of
 additional computation.
 
+## phy::Shape
+
+`phy::Shape` represents any geometric shape being represented in the world.
+Shapes contain both the standard geometric properties that you would expect
+and the physical characteristics they have. All shapes can be casted down
+into one of the following derived classes.
+
+### phy::PolygonShape
+
+### phy::EdgeShape
+
+### phy::CircleShape
 
 ## phy::Body
 
